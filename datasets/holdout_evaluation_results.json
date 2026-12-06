@@ -1,0 +1,376 @@
+{
+  "dataset": "frozen_holdout_eval.json",
+  "total_scenarios": 60,
+  "deterministic_only": {
+    "mode": "deterministic_only",
+    "status": "COMPLETED",
+    "provider": "none",
+    "selected_model": "none",
+    "total_scenarios": 60,
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1_score": 0.8571,
+    "critical_violation_recall": 1.0,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.25,
+    "abstention_rate": 0.0833,
+    "coverage": 0.9167,
+    "avg_latency_ms": 0.074,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "confusion_matrix_3x3": {
+      "COMPLIANT": {
+        "COMPLIANT": 15,
+        "NON_COMPLIANT": 0,
+        "REVIEW_REQUIRED": 0
+      },
+      "NON_COMPLIANT": {
+        "COMPLIANT": 10,
+        "NON_COMPLIANT": 30,
+        "REVIEW_REQUIRED": 0
+      },
+      "REVIEW_REQUIRED": {
+        "COMPLIANT": 0,
+        "NON_COMPLIANT": 0,
+        "REVIEW_REQUIRED": 5
+      }
+    },
+    "per_policy_metrics": {
+      "FIN-POL-001": {
+        "ground_truth_count": 10,
+        "detected_count": 5,
+        "recall": 0.5
+      },
+      "FIN-POL-002": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      },
+      "FIN-POL-003": {
+        "ground_truth_count": 5,
+        "detected_count": 0,
+        "recall": 0.0
+      },
+      "FIN-POL-004": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      },
+      "FIN-POL-006": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      },
+      "FIN-POL-007": {
+        "ground_truth_count": 5,
+        "detected_count": 0,
+        "recall": 0.0
+      },
+      "FIN-POL-009": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      },
+      "FIN-POL-010": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      },
+      "FIN-POL-011": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      }
+    }
+  },
+  "openai_semantic_only": {
+    "mode": "openai_semantic_only",
+    "status": "SKIPPED_NO_API_KEY",
+    "provider": "openai",
+    "selected_model": "gpt-5.4-mini",
+    "total_scenarios": 60,
+    "cost_estimate": {
+      "requested_calls": 60,
+      "estimated_input_tokens": 39000,
+      "estimated_output_tokens": 14400,
+      "estimated_cost_usd": 0.03135,
+      "cumulative_projected_cost_usd": 0.03135,
+      "max_requests_limit": 500,
+      "max_cost_limit_usd": 5.0,
+      "within_limits": true
+    },
+    "note": "OPENAI_API_KEY not configured in .env; configure key and re-run scripts/run_evaluation.py for live OpenAI metrics."
+  },
+  "hybrid_openai": {
+    "mode": "hybrid_openai",
+    "status": "SKIPPED_NO_API_KEY",
+    "provider": "openai",
+    "selected_model": "gpt-5.4-mini",
+    "total_scenarios": 60,
+    "cost_estimate": {
+      "requested_calls": 60,
+      "estimated_input_tokens": 39000,
+      "estimated_output_tokens": 14400,
+      "estimated_cost_usd": 0.03135,
+      "cumulative_projected_cost_usd": 0.03135,
+      "max_requests_limit": 500,
+      "max_cost_limit_usd": 5.0,
+      "within_limits": true
+    },
+    "note": "OPENAI_API_KEY not configured in .env; configure key and re-run scripts/run_evaluation.py for live OpenAI metrics."
+  },
+  "offline_fallback_hybrid": {
+    "mode": "offline_fallback_hybrid",
+    "status": "COMPLETED",
+    "provider": "deterministic_fallback",
+    "selected_model": "none",
+    "total_scenarios": 60,
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1_score": 0.8571,
+    "critical_violation_recall": 1.0,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.25,
+    "abstention_rate": 0.0833,
+    "coverage": 0.9167,
+    "avg_latency_ms": 0.08,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "confusion_matrix_3x3": {
+      "COMPLIANT": {
+        "COMPLIANT": 15,
+        "NON_COMPLIANT": 0,
+        "REVIEW_REQUIRED": 0
+      },
+      "NON_COMPLIANT": {
+        "COMPLIANT": 10,
+        "NON_COMPLIANT": 30,
+        "REVIEW_REQUIRED": 0
+      },
+      "REVIEW_REQUIRED": {
+        "COMPLIANT": 0,
+        "NON_COMPLIANT": 0,
+        "REVIEW_REQUIRED": 5
+      }
+    },
+    "per_policy_metrics": {
+      "FIN-POL-001": {
+        "ground_truth_count": 10,
+        "detected_count": 5,
+        "recall": 0.5
+      },
+      "FIN-POL-002": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      },
+      "FIN-POL-003": {
+        "ground_truth_count": 5,
+        "detected_count": 0,
+        "recall": 0.0
+      },
+      "FIN-POL-004": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      },
+      "FIN-POL-006": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      },
+      "FIN-POL-007": {
+        "ground_truth_count": 5,
+        "detected_count": 0,
+        "recall": 0.0
+      },
+      "FIN-POL-009": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      },
+      "FIN-POL-010": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      },
+      "FIN-POL-011": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      }
+    }
+  },
+  "semantic_only": {
+    "mode": "offline_fallback_semantic_only",
+    "status": "COMPLETED",
+    "provider": "deterministic_fallback",
+    "selected_model": "none",
+    "total_scenarios": 60,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1_score": 0.0,
+    "critical_violation_recall": 0.0,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 1.0,
+    "abstention_rate": 0.0833,
+    "coverage": 0.9167,
+    "avg_latency_ms": 0.049,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "confusion_matrix_3x3": {
+      "COMPLIANT": {
+        "COMPLIANT": 15,
+        "NON_COMPLIANT": 0,
+        "REVIEW_REQUIRED": 0
+      },
+      "NON_COMPLIANT": {
+        "COMPLIANT": 35,
+        "NON_COMPLIANT": 0,
+        "REVIEW_REQUIRED": 5
+      },
+      "REVIEW_REQUIRED": {
+        "COMPLIANT": 5,
+        "NON_COMPLIANT": 0,
+        "REVIEW_REQUIRED": 0
+      }
+    },
+    "per_policy_metrics": {
+      "FIN-POL-001": {
+        "ground_truth_count": 10,
+        "detected_count": 0,
+        "recall": 0.0
+      },
+      "FIN-POL-002": {
+        "ground_truth_count": 5,
+        "detected_count": 0,
+        "recall": 0.0
+      },
+      "FIN-POL-003": {
+        "ground_truth_count": 5,
+        "detected_count": 0,
+        "recall": 0.0
+      },
+      "FIN-POL-004": {
+        "ground_truth_count": 5,
+        "detected_count": 0,
+        "recall": 0.0
+      },
+      "FIN-POL-006": {
+        "ground_truth_count": 5,
+        "detected_count": 0,
+        "recall": 0.0
+      },
+      "FIN-POL-007": {
+        "ground_truth_count": 5,
+        "detected_count": 0,
+        "recall": 0.0
+      },
+      "FIN-POL-009": {
+        "ground_truth_count": 5,
+        "detected_count": 0,
+        "recall": 0.0
+      },
+      "FIN-POL-010": {
+        "ground_truth_count": 5,
+        "detected_count": 0,
+        "recall": 0.0
+      },
+      "FIN-POL-011": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      }
+    }
+  },
+  "hybrid": {
+    "mode": "offline_fallback_hybrid",
+    "status": "COMPLETED",
+    "provider": "deterministic_fallback",
+    "selected_model": "none",
+    "total_scenarios": 60,
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1_score": 0.8571,
+    "critical_violation_recall": 1.0,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.25,
+    "abstention_rate": 0.0833,
+    "coverage": 0.9167,
+    "avg_latency_ms": 0.08,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "estimated_cost_usd": 0.0,
+    "confusion_matrix_3x3": {
+      "COMPLIANT": {
+        "COMPLIANT": 15,
+        "NON_COMPLIANT": 0,
+        "REVIEW_REQUIRED": 0
+      },
+      "NON_COMPLIANT": {
+        "COMPLIANT": 10,
+        "NON_COMPLIANT": 30,
+        "REVIEW_REQUIRED": 0
+      },
+      "REVIEW_REQUIRED": {
+        "COMPLIANT": 0,
+        "NON_COMPLIANT": 0,
+        "REVIEW_REQUIRED": 5
+      }
+    },
+    "per_policy_metrics": {
+      "FIN-POL-001": {
+        "ground_truth_count": 10,
+        "detected_count": 5,
+        "recall": 0.5
+      },
+      "FIN-POL-002": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      },
+      "FIN-POL-003": {
+        "ground_truth_count": 5,
+        "detected_count": 0,
+        "recall": 0.0
+      },
+      "FIN-POL-004": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      },
+      "FIN-POL-006": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      },
+      "FIN-POL-007": {
+        "ground_truth_count": 5,
+        "detected_count": 0,
+        "recall": 0.0
+      },
+      "FIN-POL-009": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      },
+      "FIN-POL-010": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      },
+      "FIN-POL-011": {
+        "ground_truth_count": 5,
+        "detected_count": 5,
+        "recall": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "dataset_name": "Sentinel AI Independent Adversarial & Frozen Holdout Evaluation Suite",
+  "version": "3.0.0",
+  "development_dataset": {
+    "path": "datasets/independent_adversarial_eval.json",
+    "total_scenarios": 120,
+    "seed": 20261204,
+    "purpose": "Development and error analysis across 20 adversarial categories."
+  },
+  "frozen_holdout_dataset": {
+    "path": "datasets/frozen_holdout_eval.json",
+    "total_scenarios": 60,
+    "purpose": "Strictly frozen final comparative evaluation across 12 unseen templates (no rule tuning permitted)."
+  },
+  "annotation_methodology": "Hand-crafted adversarial templates authored independently of rule_engine/verifier regexes. Ground-truth labels (COMPLIANT, NON_COMPLIANT, REVIEW_REQUIRED) are assigned strictly from policy semantics and structured event states, never adjusted to match engine predictions.",
+  "known_limitations": [
+    "Paraphrased natural-language violations (subtle fee claims, upside-only guarantees, Hinglish, ASR errors) expose deterministic blind spots when running offline without OPENAI_API_KEY.",
+    "Ground truth reflects demonstration policy definitions, not legal counsel."
+  ]
+}
